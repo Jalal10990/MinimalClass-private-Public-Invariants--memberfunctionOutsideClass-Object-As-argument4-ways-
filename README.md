@@ -1,0 +1,1 @@
+# MinimalClass-private-Public-Invariants--memberfunctionOutsideClass-Object-As-argument4-ways-
